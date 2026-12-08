@@ -1,9 +1,10 @@
-Name:Adjudicate
+Name:Aura Token
 ManaCost:no cost
 Colors:white
 Types:Enchantment Aura
 
 K:Enchant:Creature
+SVar:AttachAILogic:Pump
 
 A:AB$ Untap | Cost$ Sac<1/CARDNAME> | Defined$ Enchanted | SpellDescription$ Untap enchanted creature.
 
