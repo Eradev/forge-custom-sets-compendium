@@ -11,4 +11,3 @@ SVar:TrigReturn:DB$ ChangeZone | Defined$ Self | Origin$ Graveyard | Destination
 
 Oracle:This creature can't block.\nWhen an opponent fails a trial, return this card from your graveyard to the battlefield.
 
-SVar:TrialMarker:Number$1
